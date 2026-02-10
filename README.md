@@ -14,23 +14,6 @@ model.
 
 ##  Project Structure
 
-# AI & ML Internship — Task 14
-## Model Comparison & Best Model Selection
-
-### Author
-Pranav S P
-
----
-
-##  Overview
-This project compares multiple machine learning models using the same dataset,
-preprocessing steps, and evaluation metrics to identify the best-performing
-model.
-
----
-
-##  Project Structure
-
 ```
 
 AI_ML_Task14/
