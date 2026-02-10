@@ -1,0 +1,1 @@
+{'Logistic Regression': {'Train Accuracy': 0.9868131868131869, 'Test Accuracy': 0.9736842105263158}, 'Decision Tree': {'Train Accuracy': 1.0, 'Test Accuracy': 0.9473684210526315}, 'Random Forest': {'Train Accuracy': 1.0, 'Test Accuracy': 0.9649122807017544}, 'SVM': {'Train Accuracy': 0.9868131868131869, 'Test Accuracy': 0.9736842105263158}}
